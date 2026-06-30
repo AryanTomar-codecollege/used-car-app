@@ -1,0 +1,2 @@
+#Used Car App
+single FastAPI app with SQLModel and SQLite database for managing used car listings. The app allows users to create, retrieve, and list used cars with various attributes such as make, model, year, price, mileage, fuel type, transmission, number of owners, and city.
